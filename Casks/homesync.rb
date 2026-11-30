@@ -1,6 +1,6 @@
 cask "homesync" do
-  version "1.3.8"
-  sha256 "fbaa85e728f03e7c1d96a8d3c727e958db70e6974f4f92807ad12ee69d9075c3"
+  version "1.3.9"
+  sha256 "8bbfa7bc63c47b694e46bdda5f359b0daa85205f31d6506f75928e07ff5b8f9a"
 
   url "https://github.com/schmidt-gabriel/homesync/releases/download/v#{version}/HomeSync.zip"
   name "HomeSync"
